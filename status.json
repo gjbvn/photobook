@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T23:03:45Z",
- "seconds": 1449,
+ "updated": "2026-12-01T23:38:32Z",
+ "seconds": 1541,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -68,19 +68,6 @@
    "details": []
   },
   {
-   "name": "Romain Jacquet-Lagrèze",
-   "photos": 0,
-   "status": "following",
-   "sites": [
-    "https://rjl-art.com"
-   ],
-   "pages_opened": 1,
-   "problem": "This website couldn’t be opened automatically. It may block automated visitors, or it was down. Tap the link to visit.",
-   "details": [
-    "https://rjl-art.com — the site answered 403"
-   ]
-  },
-  {
    "name": "Marcus Wendt",
    "photos": 0,
    "status": "following",
@@ -121,7 +108,7 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 4,
+   "photos": 3,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
@@ -138,6 +125,17 @@
     "https://www.henricartierbresson.org/en/"
    ],
    "pages_opened": 1,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Romain Jacquet-Lagrèze",
+   "photos": 6,
+   "status": "following",
+   "sites": [
+    "https://rjl-art.com"
+   ],
+   "pages_opened": 7,
    "problem": null,
    "details": []
   },
@@ -177,7 +175,7 @@
   },
   {
    "name": "Michael Wolf",
-   "photos": 14,
+   "photos": 17,
    "status": "following",
    "sites": [
     "https://photomichaelwolf.com"
@@ -187,25 +185,8 @@
    "details": []
   },
   {
-   "name": "Hans Gindlesberger",
-   "photos": 36,
-   "status": "following",
-   "sites": [
-    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": [
-    "https://lenscratch.com/2014/07/teresa-gagliano-flaneur/ — the site answered 429",
-    "https://lenscratch.com/2014/07/antoine-bruy-scrublands/ — the site answered 429",
-    "https://lenscratch.com/ — the site answered 429",
-    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429",
-    "https://lenscratch.com/educator-of-the-month/ — the site answered 429"
-   ]
-  },
-  {
    "name": "Jason Kummerfeldt",
-   "photos": 56,
+   "photos": 50,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -213,6 +194,23 @@
    "pages_opened": 24,
    "problem": null,
    "details": []
+  },
+  {
+   "name": "Hans Gindlesberger",
+   "photos": 56,
+   "status": "following",
+   "sites": [
+    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
+   ],
+   "pages_opened": 24,
+   "problem": null,
+   "details": [
+    "https://lenscratch.com/2014/07/antoine-bruy-scrublands/ — the site answered 429",
+    "https://lenscratch.com/2014/07/patrick-nagatani-tapeestries-the-spirit-of-permanence-and-impermanence/ — the site answered 429",
+    "https://lenscratch.com/ — the site answered 429",
+    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429",
+    "https://lenscratch.com/educator-of-the-month/ — the site answered 429"
+   ]
   },
   {
    "name": "Rinzi Ruiz",
@@ -233,7 +231,7 @@
   },
   {
    "name": "Tristan Olphe",
-   "photos": 75,
+   "photos": 74,
    "status": "following",
    "sites": [
     "https://tristanolphe.com",
@@ -269,22 +267,22 @@
    "details": []
   },
   {
-   "name": "Todd Hido",
-   "photos": 84,
+   "name": "Etienne Perrone",
+   "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.toddhido.com"
+    "https://www.etienneperrone.com/"
    ],
    "pages_opened": 24,
    "problem": null,
    "details": []
   },
   {
-   "name": "Etienne Perrone",
+   "name": "Todd Hido",
    "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.etienneperrone.com/"
+    "https://www.toddhido.com"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -384,34 +382,12 @@
   },
   {
    "name": "Daniel Soares",
-   "photos": 124,
+   "photos": 122,
    "status": "following",
    "sites": [
     "https://www.saveur.com/neon-nights-nyc"
    ],
-   "pages_opened": 13,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Aurélien Aumond",
-   "photos": 131,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
-   ],
-   "pages_opened": 5,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Manuel Alvarez Diestro",
-   "photos": 132,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
-   ],
-   "pages_opened": 4,
+   "pages_opened": 14,
    "problem": null,
    "details": []
   },
@@ -428,18 +404,18 @@
   },
   {
    "name": "Philip Jones Griffiths",
-   "photos": 136,
+   "photos": 137,
    "status": "following",
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
    ],
-   "pages_opened": 20,
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
   {
    "name": "Hanoi non-intentional design (Core77)",
-   "photos": 142,
+   "photos": 139,
    "status": "following",
    "sites": [
     "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
@@ -456,6 +432,17 @@
     "https://www.nicoletung.com"
    ],
    "pages_opened": 5,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Florian W. Mueller",
+   "photos": 145,
+   "status": "following",
+   "sites": [
+    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+   ],
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -743,10 +730,14 @@
     "https://spruethmagers.com/artists/bernd-hilla-becher/",
     "https://www.moma.org/artists/436"
    ],
-   "pages_opened": 4,
+   "pages_opened": 28,
    "problem": null,
    "details": [
-    "https://www.moma.org/artists/436 — the site answered 403"
+    "https://www.moma.org/collection/ — the site answered 403",
+    "https://www.moma.org/calendar/film — the site answered 403",
+    "https://www.moma.org/calendar/exhibitions/history — the site answered 403",
+    "https://www.moma.org/collection/works/2106?artist_id=436&page=1&sov_referrer=artist — the site answered 403",
+    "https://www.moma.org/ — the site answered 403"
    ]
   },
   {
@@ -814,11 +805,9 @@
    "sites": [
     "https://www.tbsnews.net/node/1216191"
    ],
-   "pages_opened": 1,
-   "problem": "Couldn’t reach the website this time; showing the photos found before.",
-   "details": [
-    "https://www.tbsnews.net/node/1216191 — Page.evaluate: Execution context was destroyed, most likely because of a navigation"
-   ]
+   "pages_opened": 4,
+   "problem": null,
+   "details": []
   },
   {
    "name": "Hanoi rain nightscapes (Saigoneer)",
@@ -843,17 +832,6 @@
    "details": []
   },
   {
-   "name": "Florian W. Mueller",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
-   ],
-   "pages_opened": 18,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Franck Bohbot",
    "photos": 150,
    "status": "following",
@@ -871,7 +849,22 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 13,
+   "pages_opened": 16,
+   "problem": null,
+   "details": [
+    "https://mymodernmet.com/?p=373856&preview=true&preview_id=373856 — the site answered 404",
+    "https://mymodernmet.com/?p=97467&preview=true&preview_id=97467 — the site answered 404",
+    "https://mymodernmet.com/xavier-portela-photography-tokyos-glow-pink/ — the site answered 404"
+   ]
+  },
+  {
+   "name": "Aurélien Aumond",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
+   ],
+   "pages_opened": 4,
    "problem": null,
    "details": []
   },
@@ -898,19 +891,30 @@
    "details": []
   },
   {
+   "name": "Manuel Alvarez Diestro",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
+   ],
+   "pages_opened": 4,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "The Vietnamese plastic stool (Vietcetera)",
    "photos": 150,
    "status": "following",
    "sites": [
     "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool"
    ],
-   "pages_opened": 11,
+   "pages_opened": 9,
    "problem": null,
    "details": []
   },
   {
    "name": "Stills",
-   "photos": 3025,
+   "photos": 3027,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
