@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T23:38:32Z",
- "seconds": 1541,
+ "updated": "2026-12-02T23:50:38Z",
+ "seconds": 1607,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -125,8 +125,10 @@
     "https://www.henricartierbresson.org/en/"
    ],
    "pages_opened": 1,
-   "problem": null,
-   "details": []
+   "problem": "Couldn’t reach the website this time; showing the photos found before.",
+   "details": [
+    "https://www.henricartierbresson.org/en/ — the site answered 404"
+   ]
   },
   {
    "name": "Romain Jacquet-Lagrèze",
@@ -175,7 +177,7 @@
   },
   {
    "name": "Michael Wolf",
-   "photos": 17,
+   "photos": 14,
    "status": "following",
    "sites": [
     "https://photomichaelwolf.com"
@@ -185,19 +187,8 @@
    "details": []
   },
   {
-   "name": "Jason Kummerfeldt",
-   "photos": 50,
-   "status": "following",
-   "sites": [
-    "https://graincheck.darkroom.com"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Hans Gindlesberger",
-   "photos": 56,
+   "photos": 24,
    "status": "following",
    "sites": [
     "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
@@ -205,12 +196,23 @@
    "pages_opened": 24,
    "problem": null,
    "details": [
-    "https://lenscratch.com/2014/07/antoine-bruy-scrublands/ — the site answered 429",
-    "https://lenscratch.com/2014/07/patrick-nagatani-tapeestries-the-spirit-of-permanence-and-impermanence/ — the site answered 429",
+    "https://lenscratch.com/submit/submit-to-student-prize-2026/ — the site answered 429",
+    "https://lenscratch.com/2014/07/michelle-rogers-pritzl-those-whose-hands-and-hearts-are-pure/ — the site answered 429",
+    "https://lenscratch.com/2014/07/teresa-gagliano-flaneur/ — the site answered 429",
     "https://lenscratch.com/ — the site answered 429",
-    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429",
-    "https://lenscratch.com/educator-of-the-month/ — the site answered 429"
+    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429"
    ]
+  },
+  {
+   "name": "Jason Kummerfeldt",
+   "photos": 53,
+   "status": "following",
+   "sites": [
+    "https://graincheck.darkroom.com"
+   ],
+   "pages_opened": 24,
+   "problem": null,
+   "details": []
   },
   {
    "name": "Rinzi Ruiz",
@@ -312,21 +314,10 @@
   },
   {
    "name": "Vivian Maier",
-   "photos": 99,
+   "photos": 90,
    "status": "following",
    "sites": [
     "https://www.vivianmaier.com"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Daido Moriyama",
-   "photos": 103,
-   "status": "following",
-   "sites": [
-    "https://www.moriyamadaido.com/en/"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -351,6 +342,17 @@
     "https://www.legalnomads.com/adventures-in-sleeping-an-instagram-series"
    ],
    "pages_opened": 1,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Daido Moriyama",
+   "photos": 106,
+   "status": "following",
+   "sites": [
+    "https://www.moriyamadaido.com/en/"
+   ],
+   "pages_opened": 24,
    "problem": null,
    "details": []
   },
@@ -382,7 +384,7 @@
   },
   {
    "name": "Daniel Soares",
-   "photos": 122,
+   "photos": 123,
    "status": "following",
    "sites": [
     "https://www.saveur.com/neon-nights-nyc"
@@ -404,7 +406,7 @@
   },
   {
    "name": "Philip Jones Griffiths",
-   "photos": 137,
+   "photos": 136,
    "status": "following",
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
@@ -415,7 +417,7 @@
   },
   {
    "name": "Hanoi non-intentional design (Core77)",
-   "photos": 139,
+   "photos": 140,
    "status": "following",
    "sites": [
     "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
@@ -432,17 +434,6 @@
     "https://www.nicoletung.com"
    ],
    "pages_opened": 5,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Florian W. Mueller",
-   "photos": 145,
-   "status": "following",
-   "sites": [
-    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
-   ],
-   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -487,7 +478,7 @@
     "https://www.jamespopsys.com",
     "https://www.jamespopsys.com/store"
    ],
-   "pages_opened": 19,
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -704,7 +695,7 @@
     "https://whitbymuseum.org.uk/collection/photography/",
     "https://shop.whitbymuseum.org.uk/"
    ],
-   "pages_opened": 19,
+   "pages_opened": 26,
    "problem": null,
    "details": []
   },
@@ -832,6 +823,17 @@
    "details": []
   },
   {
+   "name": "Florian W. Mueller",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+   ],
+   "pages_opened": 19,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Franck Bohbot",
    "photos": 150,
    "status": "following",
@@ -849,13 +851,9 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 16,
+   "pages_opened": 11,
    "problem": null,
-   "details": [
-    "https://mymodernmet.com/?p=373856&preview=true&preview_id=373856 — the site answered 404",
-    "https://mymodernmet.com/?p=97467&preview=true&preview_id=97467 — the site answered 404",
-    "https://mymodernmet.com/xavier-portela-photography-tokyos-glow-pink/ — the site answered 404"
-   ]
+   "details": []
   },
   {
    "name": "Aurélien Aumond",
@@ -864,7 +862,7 @@
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
    ],
-   "pages_opened": 4,
+   "pages_opened": 5,
    "problem": null,
    "details": []
   },
@@ -897,7 +895,7 @@
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
    ],
-   "pages_opened": 4,
+   "pages_opened": 5,
    "problem": null,
    "details": []
   },
@@ -914,7 +912,7 @@
   },
   {
    "name": "Stills",
-   "photos": 3027,
+   "photos": 3026,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
