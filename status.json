@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T23:39:56Z",
- "seconds": 1679,
+ "updated": "2026-12-04T22:50:40Z",
+ "seconds": 1662,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -188,7 +188,7 @@
   },
   {
    "name": "Jason Kummerfeldt",
-   "photos": 55,
+   "photos": 51,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -252,22 +252,22 @@
    "details": []
   },
   {
-   "name": "Etienne Perrone",
-   "photos": 85,
+   "name": "Todd Hido",
+   "photos": 84,
    "status": "following",
    "sites": [
-    "https://www.etienneperrone.com/"
+    "https://www.toddhido.com"
    ],
    "pages_opened": 24,
    "problem": null,
    "details": []
   },
   {
-   "name": "Todd Hido",
+   "name": "Etienne Perrone",
    "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.toddhido.com"
+    "https://www.etienneperrone.com/"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -389,7 +389,7 @@
   },
   {
    "name": "Philip Jones Griffiths",
-   "photos": 137,
+   "photos": 136,
    "status": "following",
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
@@ -400,7 +400,7 @@
   },
   {
    "name": "Hanoi non-intentional design (Core77)",
-   "photos": 140,
+   "photos": 142,
    "status": "following",
    "sites": [
     "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
@@ -419,6 +419,19 @@
    "pages_opened": 5,
    "problem": null,
    "details": []
+  },
+  {
+   "name": "Florian W. Mueller",
+   "photos": 147,
+   "status": "following",
+   "sites": [
+    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+   ],
+   "pages_opened": 18,
+   "problem": null,
+   "details": [
+    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
+   ]
   },
   {
    "name": "Thomas Heaton",
@@ -517,6 +530,18 @@
     "https://www.rehahnphotographer.com"
    ],
    "pages_opened": 8,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Nguyen The Son",
+   "photos": 149,
+   "status": "following",
+   "sites": [
+    "https://nguyenartfoundation.com/artist/nguyen-the-son/",
+    "https://artvietnamgallery.com/product-category/artist/vietnamese-artists/nguyen-the-son/"
+   ],
+   "pages_opened": 9,
    "problem": null,
    "details": []
   },
@@ -623,18 +648,6 @@
    "details": []
   },
   {
-   "name": "Nguyen The Son",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://nguyenartfoundation.com/artist/nguyen-the-son/",
-    "https://artvietnamgallery.com/product-category/artist/vietnamese-artists/nguyen-the-son/"
-   ],
-   "pages_opened": 9,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Vietnam Streets",
    "photos": 150,
    "status": "following",
@@ -704,10 +717,14 @@
     "https://spruethmagers.com/artists/bernd-hilla-becher/",
     "https://www.moma.org/artists/436"
    ],
-   "pages_opened": 4,
+   "pages_opened": 28,
    "problem": null,
    "details": [
-    "https://www.moma.org/artists/436 — the site answered 403"
+    "https://www.moma.org/collection/ — the site answered 403",
+    "https://www.moma.org/calendar/film — the site answered 403",
+    "https://www.moma.org/calendar/exhibitions/history — the site answered 403",
+    "https://www.moma.org/collection/works/2106?artist_id=436&page=1&sov_referrer=artist — the site answered 403",
+    "https://www.moma.org/ — the site answered 403"
    ]
   },
   {
@@ -717,7 +734,7 @@
    "sites": [
     "https://christophejacrot.com"
    ],
-   "pages_opened": 7,
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -813,17 +830,6 @@
    "details": []
   },
   {
-   "name": "Florian W. Mueller",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
-   ],
-   "pages_opened": 19,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Franck Bohbot",
    "photos": 150,
    "status": "following",
@@ -841,7 +847,7 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 11,
+   "pages_opened": 12,
    "problem": null,
    "details": []
   },
@@ -852,7 +858,7 @@
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
    ],
-   "pages_opened": 6,
+   "pages_opened": 7,
    "problem": null,
    "details": []
   },
@@ -885,7 +891,7 @@
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
    ],
-   "pages_opened": 6,
+   "pages_opened": 7,
    "problem": null,
    "details": []
   },
@@ -902,7 +908,7 @@
   },
   {
    "name": "Stills",
-   "photos": 2364,
+   "photos": 2375,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
