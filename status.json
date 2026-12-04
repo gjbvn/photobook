@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T23:50:38Z",
- "seconds": 1607,
+ "updated": "2026-12-03T23:39:56Z",
+ "seconds": 1679,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -177,7 +177,7 @@
   },
   {
    "name": "Michael Wolf",
-   "photos": 14,
+   "photos": 17,
    "status": "following",
    "sites": [
     "https://photomichaelwolf.com"
@@ -187,25 +187,8 @@
    "details": []
   },
   {
-   "name": "Hans Gindlesberger",
-   "photos": 24,
-   "status": "following",
-   "sites": [
-    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": [
-    "https://lenscratch.com/submit/submit-to-student-prize-2026/ — the site answered 429",
-    "https://lenscratch.com/2014/07/michelle-rogers-pritzl-those-whose-hands-and-hearts-are-pure/ — the site answered 429",
-    "https://lenscratch.com/2014/07/teresa-gagliano-flaneur/ — the site answered 429",
-    "https://lenscratch.com/ — the site answered 429",
-    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429"
-   ]
-  },
-  {
    "name": "Jason Kummerfeldt",
-   "photos": 53,
+   "photos": 55,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -314,7 +297,7 @@
   },
   {
    "name": "Vivian Maier",
-   "photos": 90,
+   "photos": 99,
    "status": "following",
    "sites": [
     "https://www.vivianmaier.com"
@@ -325,7 +308,7 @@
   },
   {
    "name": "Jon Enoch",
-   "photos": 103,
+   "photos": 104,
    "status": "following",
    "sites": [
     "https://www.jonenoch.com"
@@ -384,12 +367,12 @@
   },
   {
    "name": "Daniel Soares",
-   "photos": 123,
+   "photos": 130,
    "status": "following",
    "sites": [
     "https://www.saveur.com/neon-nights-nyc"
    ],
-   "pages_opened": 14,
+   "pages_opened": 12,
    "problem": null,
    "details": []
   },
@@ -406,7 +389,7 @@
   },
   {
    "name": "Philip Jones Griffiths",
-   "photos": 136,
+   "photos": 137,
    "status": "following",
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
@@ -721,14 +704,10 @@
     "https://spruethmagers.com/artists/bernd-hilla-becher/",
     "https://www.moma.org/artists/436"
    ],
-   "pages_opened": 28,
+   "pages_opened": 4,
    "problem": null,
    "details": [
-    "https://www.moma.org/collection/ — the site answered 403",
-    "https://www.moma.org/calendar/film — the site answered 403",
-    "https://www.moma.org/calendar/exhibitions/history — the site answered 403",
-    "https://www.moma.org/collection/works/2106?artist_id=436&page=1&sov_referrer=artist — the site answered 403",
-    "https://www.moma.org/ — the site answered 403"
+    "https://www.moma.org/artists/436 — the site answered 403"
    ]
   },
   {
@@ -738,7 +717,7 @@
    "sites": [
     "https://christophejacrot.com"
    ],
-   "pages_opened": 6,
+   "pages_opened": 7,
    "problem": null,
    "details": []
   },
@@ -786,6 +765,17 @@
     "https://terragalleria.com/pictures-subjects/people-sleeping"
    ],
    "pages_opened": 28,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Hans Gindlesberger",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
+   ],
+   "pages_opened": 22,
    "problem": null,
    "details": []
   },
@@ -862,7 +852,7 @@
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
    ],
-   "pages_opened": 5,
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -895,7 +885,7 @@
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
    ],
-   "pages_opened": 5,
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -906,13 +896,13 @@
    "sites": [
     "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool"
    ],
-   "pages_opened": 9,
+   "pages_opened": 11,
    "problem": null,
    "details": []
   },
   {
    "name": "Stills",
-   "photos": 3026,
+   "photos": 2364,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
@@ -968,7 +958,13 @@
    ],
    "pages_opened": 50,
    "problem": null,
-   "details": []
+   "details": [
+    "https://www.stills.com/stock-images/travel — the site answered 405",
+    "https://www.stills.com/stock-images/travel?page=2 — the site answered 405",
+    "https://www.stills.com/stock-images/travel?page=3 — the site answered 405",
+    "https://www.stills.com/stock-images/travel?page=4 — the site answered 405",
+    "https://www.stills.com/stock-images/travel?page=5 — the site answered 405"
+   ]
   }
  ]
 }
