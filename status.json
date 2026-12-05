@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T22:50:40Z",
- "seconds": 1662,
+ "updated": "2026-12-05T22:42:04Z",
+ "seconds": 1621,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -216,7 +216,7 @@
   },
   {
    "name": "Tristan Olphe",
-   "photos": 74,
+   "photos": 75,
    "status": "following",
    "sites": [
     "https://tristanolphe.com",
@@ -367,12 +367,34 @@
   },
   {
    "name": "Daniel Soares",
-   "photos": 130,
+   "photos": 124,
    "status": "following",
    "sites": [
     "https://www.saveur.com/neon-nights-nyc"
    ],
    "pages_opened": 12,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Aurélien Aumond",
+   "photos": 130,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
+   ],
+   "pages_opened": 4,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Manuel Alvarez Diestro",
+   "photos": 134,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
+   ],
+   "pages_opened": 4,
    "problem": null,
    "details": []
   },
@@ -389,23 +411,12 @@
   },
   {
    "name": "Philip Jones Griffiths",
-   "photos": 136,
+   "photos": 137,
    "status": "following",
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
    ],
-   "pages_opened": 18,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Hanoi non-intentional design (Core77)",
-   "photos": 142,
-   "status": "following",
-   "sites": [
-    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
-   ],
-   "pages_opened": 6,
+   "pages_opened": 19,
    "problem": null,
    "details": []
   },
@@ -421,17 +432,15 @@
    "details": []
   },
   {
-   "name": "Florian W. Mueller",
-   "photos": 147,
+   "name": "Hanoi non-intentional design (Core77)",
+   "photos": 144,
    "status": "following",
    "sites": [
-    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
    ],
-   "pages_opened": 18,
+   "pages_opened": 6,
    "problem": null,
-   "details": [
-    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
-   ]
+   "details": []
   },
   {
    "name": "Thomas Heaton",
@@ -734,7 +743,7 @@
    "sites": [
     "https://christophejacrot.com"
    ],
-   "pages_opened": 6,
+   "pages_opened": 7,
    "problem": null,
    "details": []
   },
@@ -803,7 +812,7 @@
    "sites": [
     "https://www.tbsnews.net/node/1216191"
    ],
-   "pages_opened": 4,
+   "pages_opened": 5,
    "problem": null,
    "details": []
   },
@@ -830,6 +839,17 @@
    "details": []
   },
   {
+   "name": "Florian W. Mueller",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+   ],
+   "pages_opened": 19,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Franck Bohbot",
    "photos": 150,
    "status": "following",
@@ -847,18 +867,7 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 12,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Aurélien Aumond",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
-   ],
-   "pages_opened": 7,
+   "pages_opened": 13,
    "problem": null,
    "details": []
   },
@@ -885,17 +894,6 @@
    "details": []
   },
   {
-   "name": "Manuel Alvarez Diestro",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
-   ],
-   "pages_opened": 7,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "The Vietnamese plastic stool (Vietcetera)",
    "photos": 150,
    "status": "following",
@@ -908,7 +906,7 @@
   },
   {
    "name": "Stills",
-   "photos": 2375,
+   "photos": 2363,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
