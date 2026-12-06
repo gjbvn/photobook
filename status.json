@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T22:42:04Z",
- "seconds": 1621,
+ "updated": "2026-12-06T22:43:16Z",
+ "seconds": 1676,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 3,
+   "photos": 4,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
@@ -188,7 +188,7 @@
   },
   {
    "name": "Jason Kummerfeldt",
-   "photos": 51,
+   "photos": 55,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -366,13 +366,13 @@
    "details": []
   },
   {
-   "name": "Daniel Soares",
-   "photos": 124,
+   "name": "Manuel Alvarez Diestro",
+   "photos": 126,
    "status": "following",
    "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
+    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
    ],
-   "pages_opened": 12,
+   "pages_opened": 4,
    "problem": null,
    "details": []
   },
@@ -388,13 +388,13 @@
    "details": []
   },
   {
-   "name": "Manuel Alvarez Diestro",
-   "photos": 134,
+   "name": "Daniel Soares",
+   "photos": 130,
    "status": "following",
    "sites": [
-    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
+    "https://www.saveur.com/neon-nights-nyc"
    ],
-   "pages_opened": 4,
+   "pages_opened": 12,
    "problem": null,
    "details": []
   },
@@ -411,12 +411,12 @@
   },
   {
    "name": "Philip Jones Griffiths",
-   "photos": 137,
+   "photos": 136,
    "status": "following",
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
    ],
-   "pages_opened": 19,
+   "pages_opened": 20,
    "problem": null,
    "details": []
   },
@@ -428,17 +428,6 @@
     "https://www.nicoletung.com"
    ],
    "pages_opened": 5,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Hanoi non-intentional design (Core77)",
-   "photos": 144,
-   "status": "following",
-   "sites": [
-    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
-   ],
-   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -726,14 +715,10 @@
     "https://spruethmagers.com/artists/bernd-hilla-becher/",
     "https://www.moma.org/artists/436"
    ],
-   "pages_opened": 28,
+   "pages_opened": 4,
    "problem": null,
    "details": [
-    "https://www.moma.org/collection/ — the site answered 403",
-    "https://www.moma.org/calendar/film — the site answered 403",
-    "https://www.moma.org/calendar/exhibitions/history — the site answered 403",
-    "https://www.moma.org/collection/works/2106?artist_id=436&page=1&sov_referrer=artist — the site answered 403",
-    "https://www.moma.org/ — the site answered 403"
+    "https://www.moma.org/artists/436 — the site answered 403"
    ]
   },
   {
@@ -743,7 +728,7 @@
    "sites": [
     "https://christophejacrot.com"
    ],
-   "pages_opened": 7,
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -812,7 +797,7 @@
    "sites": [
     "https://www.tbsnews.net/node/1216191"
    ],
-   "pages_opened": 5,
+   "pages_opened": 4,
    "problem": null,
    "details": []
   },
@@ -845,7 +830,7 @@
    "sites": [
     "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
    ],
-   "pages_opened": 19,
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -867,9 +852,15 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 13,
+   "pages_opened": 19,
    "problem": null,
-   "details": []
+   "details": [
+    "https://mymodernmet.com/?p=373856&preview=true&preview_id=373856 — the site answered 404",
+    "https://mymodernmet.com/?p=97467&preview=true&preview_id=97467 — the site answered 404",
+    "https://mymodernmet.com/xavier-portela-photography-tokyos-glow-pink/ — the site answered 404",
+    "https://mymodernmet.com/mary-mugot-night-photography-hong-kong/ — the site answered 404",
+    "https://mymodernmet.com/sharon-blance-hong-kong-neon/ — the site answered 404"
+   ]
   },
   {
    "name": "Hammock cafés (Vietnam Coracle)",
@@ -894,6 +885,17 @@
    "details": []
   },
   {
+   "name": "Hanoi non-intentional design (Core77)",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
+   ],
+   "pages_opened": 6,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "The Vietnamese plastic stool (Vietcetera)",
    "photos": 150,
    "status": "following",
@@ -906,7 +908,7 @@
   },
   {
    "name": "Stills",
-   "photos": 2363,
+   "photos": 2344,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
