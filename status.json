@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T22:43:16Z",
- "seconds": 1676,
+ "updated": "2026-12-07T22:57:31Z",
+ "seconds": 1869,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 4,
+   "photos": 3,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
@@ -188,7 +188,7 @@
   },
   {
    "name": "Jason Kummerfeldt",
-   "photos": 55,
+   "photos": 50,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -216,7 +216,7 @@
   },
   {
    "name": "Tristan Olphe",
-   "photos": 75,
+   "photos": 74,
    "status": "following",
    "sites": [
     "https://tristanolphe.com",
@@ -252,22 +252,22 @@
    "details": []
   },
   {
-   "name": "Todd Hido",
-   "photos": 84,
+   "name": "Etienne Perrone",
+   "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.toddhido.com"
+    "https://www.etienneperrone.com/"
    ],
    "pages_opened": 24,
    "problem": null,
    "details": []
   },
   {
-   "name": "Etienne Perrone",
+   "name": "Todd Hido",
    "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.etienneperrone.com/"
+    "https://www.toddhido.com"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -350,8 +350,19 @@
    "pages_opened": 28,
    "problem": null,
    "details": [
-    "https://www.magnumphotos.com/photographer/chris-killip/ — the site answered 403"
+    "https://www.magnumphotos.com/photographer/chris-killip/ — the site answered 404"
    ]
+  },
+  {
+   "name": "Daniel Soares",
+   "photos": 110,
+   "status": "following",
+   "sites": [
+    "https://www.saveur.com/neon-nights-nyc"
+   ],
+   "pages_opened": 11,
+   "problem": null,
+   "details": []
   },
   {
    "name": "Willem Verbeeck",
@@ -366,35 +377,13 @@
    "details": []
   },
   {
-   "name": "Manuel Alvarez Diestro",
-   "photos": 126,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
-   ],
-   "pages_opened": 4,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Aurélien Aumond",
-   "photos": 130,
+   "photos": 121,
    "status": "following",
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
    ],
    "pages_opened": 4,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Daniel Soares",
-   "photos": 130,
-   "status": "following",
-   "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
-   ],
-   "pages_opened": 12,
    "problem": null,
    "details": []
   },
@@ -411,12 +400,23 @@
   },
   {
    "name": "Philip Jones Griffiths",
-   "photos": 136,
+   "photos": 137,
    "status": "following",
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
    ],
-   "pages_opened": 20,
+   "pages_opened": 19,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Manuel Alvarez Diestro",
+   "photos": 139,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
+   ],
+   "pages_opened": 4,
    "problem": null,
    "details": []
   },
@@ -428,6 +428,17 @@
     "https://www.nicoletung.com"
    ],
    "pages_opened": 5,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Hanoi non-intentional design (Core77)",
+   "photos": 144,
+   "status": "following",
+   "sites": [
+    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
+   ],
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -532,18 +543,6 @@
    "details": []
   },
   {
-   "name": "Nguyen The Son",
-   "photos": 149,
-   "status": "following",
-   "sites": [
-    "https://nguyenartfoundation.com/artist/nguyen-the-son/",
-    "https://artvietnamgallery.com/product-category/artist/vietnamese-artists/nguyen-the-son/"
-   ],
-   "pages_opened": 9,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Fan Ho",
    "photos": 150,
    "status": "following",
@@ -583,11 +582,9 @@
    "sites": [
     "https://www.magnumphotos.com/photographer/gueorgui-pinkhassov/"
    ],
-   "pages_opened": 1,
-   "problem": "Couldn’t reach the website this time; showing the photos found before.",
-   "details": [
-    "https://www.magnumphotos.com/photographer/gueorgui-pinkhassov/ — the site answered 403"
-   ]
+   "pages_opened": 12,
+   "problem": null,
+   "details": []
   },
   {
    "name": "Catherine Karnow",
@@ -646,6 +643,18 @@
    "details": []
   },
   {
+   "name": "Nguyen The Son",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://nguyenartfoundation.com/artist/nguyen-the-son/",
+    "https://artvietnamgallery.com/product-category/artist/vietnamese-artists/nguyen-the-son/"
+   ],
+   "pages_opened": 9,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Vietnam Streets",
    "photos": 150,
    "status": "following",
@@ -663,11 +672,9 @@
    "sites": [
     "https://www.magnumphotos.com/photographer/jean-gaumy/"
    ],
-   "pages_opened": 1,
-   "problem": "Couldn’t reach the website this time; showing the photos found before.",
-   "details": [
-    "https://www.magnumphotos.com/photographer/jean-gaumy/ — the site answered 403"
-   ]
+   "pages_opened": 12,
+   "problem": null,
+   "details": []
   },
   {
    "name": "Rob Hornstra",
@@ -701,11 +708,9 @@
     "https://www.magnumphotos.com/photographer/alec-soth/",
     "https://alecsoth.com/photography/"
    ],
-   "pages_opened": 7,
+   "pages_opened": 22,
    "problem": null,
-   "details": [
-    "https://www.magnumphotos.com/photographer/alec-soth/ — the site answered 403"
-   ]
+   "details": []
   },
   {
    "name": "Bernd & Hilla Becher",
@@ -761,11 +766,9 @@
    "sites": [
     "https://www.magnumphotos.com/photographer/ian-berry/"
    ],
-   "pages_opened": 1,
-   "problem": "Couldn’t reach the website this time; showing the photos found before.",
-   "details": [
-    "https://www.magnumphotos.com/photographer/ian-berry/ — the site answered 403"
-   ]
+   "pages_opened": 12,
+   "problem": null,
+   "details": []
   },
   {
    "name": "QT Luong",
@@ -777,7 +780,13 @@
    ],
    "pages_opened": 28,
    "problem": null,
-   "details": []
+   "details": [
+    "https://terragalleria.com/pictures-subjects/alpenglow/alpenglow.7.html — Page.goto: net::ERR_CONNECTION_RESET at https://terragalleria.com/pictures-subjects/alpenglow/alpenglow.7.html",
+    "https://terragalleria.com/pictures-subjects/alpenglow/index.html — Page.goto: Navigation to \"https://terragalleria.com/pictures-subjects/alpenglow/index.html\" is interrupted by another na",
+    "https://terragalleria.com/pictures-subjects/aurora-borealis/ — Page.goto: Navigation to \"https://terragalleria.com/pictures-subjects/aurora-borealis/\" is interrupted by another naviga",
+    "https://terragalleria.com/pictures-subjects/cloudless-sky/ — Page.goto: Navigation to \"https://terragalleria.com/pictures-subjects/cloudless-sky/\" is interrupted by another navigati",
+    "https://terragalleria.com/pictures-subjects/clouds/ — Page.goto: Navigation to \"https://terragalleria.com/pictures-subjects/clouds/\" is interrupted by another navigation to \""
+   ]
   },
   {
    "name": "Hans Gindlesberger",
@@ -830,9 +839,11 @@
    "sites": [
     "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
    ],
-   "pages_opened": 18,
+   "pages_opened": 19,
    "problem": null,
-   "details": []
+   "details": [
+    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
+   ]
   },
   {
    "name": "Franck Bohbot",
@@ -852,7 +863,7 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 19,
+   "pages_opened": 18,
    "problem": null,
    "details": [
     "https://mymodernmet.com/?p=373856&preview=true&preview_id=373856 — the site answered 404",
@@ -885,30 +896,19 @@
    "details": []
   },
   {
-   "name": "Hanoi non-intentional design (Core77)",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
-   ],
-   "pages_opened": 6,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "The Vietnamese plastic stool (Vietcetera)",
    "photos": 150,
    "status": "following",
    "sites": [
     "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool"
    ],
-   "pages_opened": 11,
+   "pages_opened": 9,
    "problem": null,
    "details": []
   },
   {
    "name": "Stills",
-   "photos": 2344,
+   "photos": 2365,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
