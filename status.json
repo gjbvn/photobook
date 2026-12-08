@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T22:57:31Z",
- "seconds": 1869,
+ "updated": "2026-12-08T22:57:13Z",
+ "seconds": 1682,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 3,
+   "photos": 4,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
@@ -187,8 +187,24 @@
    "details": []
   },
   {
+   "name": "Vivian Maier",
+   "photos": 56,
+   "status": "following",
+   "sites": [
+    "https://www.vivianmaier.com"
+   ],
+   "pages_opened": 15,
+   "problem": null,
+   "details": [
+    "https://www.vivianmaier.com/gallery/self-portraits-color/ — Page.goto: Timeout 40000ms exceeded.",
+    "https://www.vivianmaier.com/vivian-maier-books/vivian-maier-photographer-found/ — Page.goto: Timeout 40000ms exceeded.",
+    "https://www.vivianmaier.com/vivian-maier-books/vivian-maier-self-portraits/ — Page.goto: Timeout 40000ms exceeded.",
+    "https://www.vivianmaier.com/vivian-maier-books/vivian-maier-the-color-work-book/ — Page.goto: Timeout 40000ms exceeded."
+   ]
+  },
+  {
    "name": "Jason Kummerfeldt",
-   "photos": 50,
+   "photos": 57,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -216,7 +232,7 @@
   },
   {
    "name": "Tristan Olphe",
-   "photos": 74,
+   "photos": 75,
    "status": "following",
    "sites": [
     "https://tristanolphe.com",
@@ -296,17 +312,6 @@
    "details": []
   },
   {
-   "name": "Vivian Maier",
-   "photos": 99,
-   "status": "following",
-   "sites": [
-    "https://www.vivianmaier.com"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Jon Enoch",
    "photos": 104,
    "status": "following",
@@ -340,6 +345,17 @@
    "details": []
   },
   {
+   "name": "Daniel Soares",
+   "photos": 108,
+   "status": "following",
+   "sites": [
+    "https://www.saveur.com/neon-nights-nyc"
+   ],
+   "pages_opened": 9,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Chris Killip",
    "photos": 109,
    "status": "following",
@@ -350,19 +366,8 @@
    "pages_opened": 28,
    "problem": null,
    "details": [
-    "https://www.magnumphotos.com/photographer/chris-killip/ — the site answered 404"
+    "https://www.magnumphotos.com/photographer/chris-killip/ — the site answered 403"
    ]
-  },
-  {
-   "name": "Daniel Soares",
-   "photos": 110,
-   "status": "following",
-   "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
-   ],
-   "pages_opened": 11,
-   "problem": null,
-   "details": []
   },
   {
    "name": "Willem Verbeeck",
@@ -378,7 +383,7 @@
   },
   {
    "name": "Aurélien Aumond",
-   "photos": 121,
+   "photos": 129,
    "status": "following",
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
@@ -405,18 +410,29 @@
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
    ],
-   "pages_opened": 19,
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
   {
    "name": "Manuel Alvarez Diestro",
-   "photos": 139,
+   "photos": 138,
    "status": "following",
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
    ],
    "pages_opened": 4,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Florian W. Mueller",
+   "photos": 142,
+   "status": "following",
+   "sites": [
+    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+   ],
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -432,8 +448,19 @@
    "details": []
   },
   {
+   "name": "Tran Tuan Viet",
+   "photos": 145,
+   "status": "following",
+   "sites": [
+    "https://trantuanviet.com"
+   ],
+   "pages_opened": 14,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Hanoi non-intentional design (Core77)",
-   "photos": 144,
+   "photos": 145,
    "status": "following",
    "sites": [
     "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
@@ -582,9 +609,11 @@
    "sites": [
     "https://www.magnumphotos.com/photographer/gueorgui-pinkhassov/"
    ],
-   "pages_opened": 12,
-   "problem": null,
-   "details": []
+   "pages_opened": 1,
+   "problem": "Couldn’t reach the website this time; showing the photos found before.",
+   "details": [
+    "https://www.magnumphotos.com/photographer/gueorgui-pinkhassov/ — the site answered 403"
+   ]
   },
   {
    "name": "Catherine Karnow",
@@ -632,17 +661,6 @@
    "details": []
   },
   {
-   "name": "Tran Tuan Viet",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://trantuanviet.com"
-   ],
-   "pages_opened": 15,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Nguyen The Son",
    "photos": 150,
    "status": "following",
@@ -672,9 +690,11 @@
    "sites": [
     "https://www.magnumphotos.com/photographer/jean-gaumy/"
    ],
-   "pages_opened": 12,
-   "problem": null,
-   "details": []
+   "pages_opened": 1,
+   "problem": "Couldn’t reach the website this time; showing the photos found before.",
+   "details": [
+    "https://www.magnumphotos.com/photographer/jean-gaumy/ — the site answered 403"
+   ]
   },
   {
    "name": "Rob Hornstra",
@@ -708,9 +728,11 @@
     "https://www.magnumphotos.com/photographer/alec-soth/",
     "https://alecsoth.com/photography/"
    ],
-   "pages_opened": 22,
+   "pages_opened": 7,
    "problem": null,
-   "details": []
+   "details": [
+    "https://www.magnumphotos.com/photographer/alec-soth/ — the site answered 403"
+   ]
   },
   {
    "name": "Bernd & Hilla Becher",
@@ -766,9 +788,11 @@
    "sites": [
     "https://www.magnumphotos.com/photographer/ian-berry/"
    ],
-   "pages_opened": 12,
-   "problem": null,
-   "details": []
+   "pages_opened": 1,
+   "problem": "Couldn’t reach the website this time; showing the photos found before.",
+   "details": [
+    "https://www.magnumphotos.com/photographer/ian-berry/ — the site answered 403"
+   ]
   },
   {
    "name": "QT Luong",
@@ -780,13 +804,7 @@
    ],
    "pages_opened": 28,
    "problem": null,
-   "details": [
-    "https://terragalleria.com/pictures-subjects/alpenglow/alpenglow.7.html — Page.goto: net::ERR_CONNECTION_RESET at https://terragalleria.com/pictures-subjects/alpenglow/alpenglow.7.html",
-    "https://terragalleria.com/pictures-subjects/alpenglow/index.html — Page.goto: Navigation to \"https://terragalleria.com/pictures-subjects/alpenglow/index.html\" is interrupted by another na",
-    "https://terragalleria.com/pictures-subjects/aurora-borealis/ — Page.goto: Navigation to \"https://terragalleria.com/pictures-subjects/aurora-borealis/\" is interrupted by another naviga",
-    "https://terragalleria.com/pictures-subjects/cloudless-sky/ — Page.goto: Navigation to \"https://terragalleria.com/pictures-subjects/cloudless-sky/\" is interrupted by another navigati",
-    "https://terragalleria.com/pictures-subjects/clouds/ — Page.goto: Navigation to \"https://terragalleria.com/pictures-subjects/clouds/\" is interrupted by another navigation to \""
-   ]
+   "details": []
   },
   {
    "name": "Hans Gindlesberger",
@@ -795,7 +813,7 @@
    "sites": [
     "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
    ],
-   "pages_opened": 22,
+   "pages_opened": 21,
    "problem": null,
    "details": []
   },
@@ -831,19 +849,6 @@
    "pages_opened": 2,
    "problem": null,
    "details": []
-  },
-  {
-   "name": "Florian W. Mueller",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
-   ],
-   "pages_opened": 19,
-   "problem": null,
-   "details": [
-    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
-   ]
   },
   {
    "name": "Franck Bohbot",
@@ -908,7 +913,7 @@
   },
   {
    "name": "Stills",
-   "photos": 2365,
+   "photos": 2370,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
