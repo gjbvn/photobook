@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T22:57:13Z",
- "seconds": 1682,
+ "updated": "2026-12-09T23:07:26Z",
+ "seconds": 1636,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 4,
+   "photos": 3,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
@@ -187,22 +187,6 @@
    "details": []
   },
   {
-   "name": "Vivian Maier",
-   "photos": 56,
-   "status": "following",
-   "sites": [
-    "https://www.vivianmaier.com"
-   ],
-   "pages_opened": 15,
-   "problem": null,
-   "details": [
-    "https://www.vivianmaier.com/gallery/self-portraits-color/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/vivian-maier-books/vivian-maier-photographer-found/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/vivian-maier-books/vivian-maier-self-portraits/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/vivian-maier-books/vivian-maier-the-color-work-book/ — Page.goto: Timeout 40000ms exceeded."
-   ]
-  },
-  {
    "name": "Jason Kummerfeldt",
    "photos": 57,
    "status": "following",
@@ -232,7 +216,7 @@
   },
   {
    "name": "Tristan Olphe",
-   "photos": 75,
+   "photos": 74,
    "status": "following",
    "sites": [
     "https://tristanolphe.com",
@@ -312,6 +296,17 @@
    "details": []
   },
   {
+   "name": "Vivian Maier",
+   "photos": 99,
+   "status": "following",
+   "sites": [
+    "https://www.vivianmaier.com"
+   ],
+   "pages_opened": 24,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Jon Enoch",
    "photos": 104,
    "status": "following",
@@ -345,17 +340,6 @@
    "details": []
   },
   {
-   "name": "Daniel Soares",
-   "photos": 108,
-   "status": "following",
-   "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
-   ],
-   "pages_opened": 9,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Chris Killip",
    "photos": 109,
    "status": "following",
@@ -382,8 +366,19 @@
    "details": []
   },
   {
+   "name": "Daniel Soares",
+   "photos": 116,
+   "status": "following",
+   "sites": [
+    "https://www.saveur.com/neon-nights-nyc"
+   ],
+   "pages_opened": 10,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Aurélien Aumond",
-   "photos": 129,
+   "photos": 128,
    "status": "following",
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
@@ -416,7 +411,7 @@
   },
   {
    "name": "Manuel Alvarez Diestro",
-   "photos": 138,
+   "photos": 137,
    "status": "following",
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
@@ -426,13 +421,13 @@
    "details": []
   },
   {
-   "name": "Florian W. Mueller",
-   "photos": 142,
+   "name": "Hanoi non-intentional design (Core77)",
+   "photos": 140,
    "status": "following",
    "sites": [
-    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
    ],
-   "pages_opened": 18,
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -455,17 +450,6 @@
     "https://trantuanviet.com"
    ],
    "pages_opened": 14,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Hanoi non-intentional design (Core77)",
-   "photos": 145,
-   "status": "following",
-   "sites": [
-    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
-   ],
-   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -499,6 +483,17 @@
     "https://shinnoguchiphotography.com"
    ],
    "pages_opened": 7,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Florian W. Mueller",
+   "photos": 148,
+   "status": "following",
+   "sites": [
+    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+   ],
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -566,6 +561,17 @@
     "https://www.rehahnphotographer.com"
    ],
    "pages_opened": 8,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Hans Gindlesberger",
+   "photos": 149,
+   "status": "following",
+   "sites": [
+    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
+   ],
+   "pages_opened": 21,
    "problem": null,
    "details": []
   },
@@ -742,10 +748,14 @@
     "https://spruethmagers.com/artists/bernd-hilla-becher/",
     "https://www.moma.org/artists/436"
    ],
-   "pages_opened": 4,
+   "pages_opened": 28,
    "problem": null,
    "details": [
-    "https://www.moma.org/artists/436 — the site answered 403"
+    "https://www.moma.org/collection/ — the site answered 403",
+    "https://www.moma.org/calendar/film — the site answered 403",
+    "https://www.moma.org/calendar/exhibitions/history — the site answered 403",
+    "https://www.moma.org/collection/works/2106?artist_id=436&page=1&sov_referrer=artist — the site answered 403",
+    "https://www.moma.org/ — the site answered 403"
    ]
   },
   {
@@ -807,17 +817,6 @@
    "details": []
   },
   {
-   "name": "Hans Gindlesberger",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
-   ],
-   "pages_opened": 21,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Abir Abdullah",
    "photos": 150,
    "status": "following",
@@ -868,7 +867,7 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 18,
+   "pages_opened": 19,
    "problem": null,
    "details": [
     "https://mymodernmet.com/?p=373856&preview=true&preview_id=373856 — the site answered 404",
@@ -907,13 +906,13 @@
    "sites": [
     "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool"
    ],
-   "pages_opened": 9,
+   "pages_opened": 11,
    "problem": null,
    "details": []
   },
   {
    "name": "Stills",
-   "photos": 2370,
+   "photos": 2351,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
