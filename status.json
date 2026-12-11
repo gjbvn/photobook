@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T23:11:49Z",
- "seconds": 1694,
+ "updated": "2026-12-11T23:00:54Z",
+ "seconds": 1751,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 3,
+   "photos": 4,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
@@ -187,6 +187,23 @@
    "details": []
   },
   {
+   "name": "Hanoi rain nightscapes (Saigoneer)",
+   "photos": 26,
+   "status": "following",
+   "sites": [
+    "https://www.saigoneer.com/vietnam-travel/23588-photos-from-rain-soaked-nightscapes-to-a-serene-hanoian-dawn"
+   ],
+   "pages_opened": 24,
+   "problem": null,
+   "details": [
+    "https://saigoneer.com/event-photos — Page.goto: net::ERR_CONNECTION_CLOSED at https://saigoneer.com/event-photos",
+    "https://saigoneer.com/lo%E1%BA%A1t-so%E1%BA%A1t-bookshelf — Page.goto: net::ERR_CONNECTION_CLOSED at https://saigoneer.com/lo%E1%BA%A1t-so%E1%BA%A1t-bookshelf",
+    "https://saigoneer.com/saigon-street-food-restaurants — Page.goto: net::ERR_CONNECTION_CLOSED at https://saigoneer.com/saigon-street-food-restaurants",
+    "https://saigoneer.com/hanoi-street-food-restaurants — Page.goto: net::ERR_CONNECTION_CLOSED at https://saigoneer.com/hanoi-street-food-restaurants",
+    "https://saigoneer.com/vietnam-street-food-restaurants — Page.goto: net::ERR_CONNECTION_CLOSED at https://saigoneer.com/vietnam-street-food-restaurants"
+   ]
+  },
+  {
    "name": "Jason Kummerfeldt",
    "photos": 59,
    "status": "following",
@@ -227,18 +244,6 @@
    "details": [
     "https://www.lensculture.com/projects/2040189-public-interiors — the site answered 403"
    ]
-  },
-  {
-   "name": "Harry Gruyaert",
-   "photos": 76,
-   "status": "following",
-   "sites": [
-    "https://www.howardgreenberg.com/artists/harry-gruyaert",
-    "https://www.magnumphotos.com/photographer/harry-gruyaert/"
-   ],
-   "pages_opened": 28,
-   "problem": null,
-   "details": []
   },
   {
    "name": "Wouter Vanhees",
@@ -378,7 +383,7 @@
   },
   {
    "name": "Aurélien Aumond",
-   "photos": 131,
+   "photos": 123,
    "status": "following",
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
@@ -389,7 +394,7 @@
   },
   {
    "name": "Manuel Alvarez Diestro",
-   "photos": 134,
+   "photos": 133,
    "status": "following",
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
@@ -421,8 +426,19 @@
    "details": []
   },
   {
+   "name": "Tran Tuan Viet",
+   "photos": 139,
+   "status": "following",
+   "sites": [
+    "https://trantuanviet.com"
+   ],
+   "pages_opened": 20,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Hanoi non-intentional design (Core77)",
-   "photos": 142,
+   "photos": 141,
    "status": "following",
    "sites": [
     "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
@@ -443,37 +459,13 @@
    "details": []
   },
   {
-   "name": "Tran Tuan Viet",
-   "photos": 145,
-   "status": "following",
-   "sites": [
-    "https://trantuanviet.com"
-   ],
-   "pages_opened": 14,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Florian W. Mueller",
-   "photos": 146,
-   "status": "following",
-   "sites": [
-    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
-   ],
-   "pages_opened": 18,
-   "problem": null,
-   "details": [
-    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
-   ]
-  },
-  {
    "name": "Thomas Heaton",
    "photos": 148,
    "status": "following",
    "sites": [
     "https://www.thomasheaton.co.uk"
    ],
-   "pages_opened": 20,
+   "pages_opened": 21,
    "problem": null,
    "details": []
   },
@@ -567,18 +559,6 @@
    "details": []
   },
   {
-   "name": "Nguyen The Son",
-   "photos": 149,
-   "status": "following",
-   "sites": [
-    "https://nguyenartfoundation.com/artist/nguyen-the-son/",
-    "https://artvietnamgallery.com/product-category/artist/vietnamese-artists/nguyen-the-son/"
-   ],
-   "pages_opened": 9,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Fan Ho",
    "photos": 150,
    "status": "following",
@@ -610,6 +590,20 @@
    "pages_opened": 11,
    "problem": null,
    "details": []
+  },
+  {
+   "name": "Harry Gruyaert",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://www.howardgreenberg.com/artists/harry-gruyaert",
+    "https://www.magnumphotos.com/photographer/harry-gruyaert/"
+   ],
+   "pages_opened": 13,
+   "problem": null,
+   "details": [
+    "https://www.howardgreenberg.com/artists/harry-gruyaert — Page.goto: Timeout 40000ms exceeded."
+   ]
   },
   {
    "name": "Gueorgui Pinkhassov",
@@ -664,6 +658,18 @@
     "https://www.adrienjeanphotography.com"
    ],
    "pages_opened": 13,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Nguyen The Son",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://nguyenartfoundation.com/artist/nguyen-the-son/",
+    "https://artvietnamgallery.com/product-category/artist/vietnamese-artists/nguyen-the-son/"
+   ],
+   "pages_opened": 9,
    "problem": null,
    "details": []
   },
@@ -822,17 +828,6 @@
    "details": []
   },
   {
-   "name": "Hanoi rain nightscapes (Saigoneer)",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.saigoneer.com/vietnam-travel/23588-photos-from-rain-soaked-nightscapes-to-a-serene-hanoian-dawn"
-   ],
-   "pages_opened": 8,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Greg Girard",
    "photos": 150,
    "status": "following",
@@ -840,6 +835,17 @@
     "https://greggirard.com"
    ],
    "pages_opened": 2,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Florian W. Mueller",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
+   ],
+   "pages_opened": 19,
    "problem": null,
    "details": []
   },
@@ -894,13 +900,13 @@
    "sites": [
     "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool"
    ],
-   "pages_opened": 9,
+   "pages_opened": 11,
    "problem": null,
    "details": []
   },
   {
    "name": "Stills",
-   "photos": 2363,
+   "photos": 2372,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
