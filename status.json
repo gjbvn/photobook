@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T23:15:02Z",
- "seconds": 1616,
+ "updated": "2026-12-15T23:10:02Z",
+ "seconds": 1784,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -40,7 +40,7 @@
    "pages_opened": 1,
    "problem": "This website couldn’t be opened automatically. It may block automated visitors, or it was down. Tap the link to visit.",
    "details": [
-    "https://joepansa.com/portfolio — the site answered 404"
+    "https://joepansa.com/portfolio — the site answered 403"
    ]
   },
   {
@@ -108,24 +108,12 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 4,
+   "photos": 3,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
    ],
    "pages_opened": 7,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Frank Meadow Sutcliffe",
-   "photos": 5,
-   "status": "following",
-   "sites": [
-    "https://whitbymuseum.org.uk/collection/photography/",
-    "https://shop.whitbymuseum.org.uk/"
-   ],
-   "pages_opened": 2,
    "problem": null,
    "details": []
   },
@@ -199,25 +187,8 @@
    "details": []
   },
   {
-   "name": "Hans Gindlesberger",
-   "photos": 36,
-   "status": "following",
-   "sites": [
-    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": [
-    "https://lenscratch.com/2014/07/teresa-gagliano-flaneur/ — the site answered 429",
-    "https://lenscratch.com/2014/07/antoine-bruy-scrublands/ — the site answered 429",
-    "https://lenscratch.com/ — the site answered 429",
-    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429",
-    "https://lenscratch.com/educator-of-the-month/ — the site answered 429"
-   ]
-  },
-  {
    "name": "Jason Kummerfeldt",
-   "photos": 55,
+   "photos": 57,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -245,7 +216,7 @@
   },
   {
    "name": "Tristan Olphe",
-   "photos": 75,
+   "photos": 74,
    "status": "following",
    "sites": [
     "https://tristanolphe.com",
@@ -270,6 +241,32 @@
    "details": []
   },
   {
+   "name": "Vivian Maier",
+   "photos": 81,
+   "status": "following",
+   "sites": [
+    "https://www.vivianmaier.com"
+   ],
+   "pages_opened": 23,
+   "problem": null,
+   "details": [
+    "https://www.vivianmaier.com/vivian-maier-books/ — Page.goto: Timeout 40000ms exceeded.",
+    "https://www.vivianmaier.com/gallery/street-1/ — Page.goto: Timeout 40000ms exceeded.",
+    "https://www.vivianmaier.com/gallery/street-2/ — Page.goto: Timeout 40000ms exceeded."
+   ]
+  },
+  {
+   "name": "Todd Hido",
+   "photos": 82,
+   "status": "following",
+   "sites": [
+    "https://www.toddhido.com"
+   ],
+   "pages_opened": 24,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Wouter Vanhees",
    "photos": 84,
    "status": "following",
@@ -286,17 +283,6 @@
    "status": "following",
    "sites": [
     "https://www.etienneperrone.com/"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Todd Hido",
-   "photos": 85,
-   "status": "following",
-   "sites": [
-    "https://www.toddhido.com"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -325,17 +311,6 @@
    "details": []
   },
   {
-   "name": "Vivian Maier",
-   "photos": 99,
-   "status": "following",
-   "sites": [
-    "https://www.vivianmaier.com"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Jon Enoch",
    "photos": 104,
    "status": "following",
@@ -348,7 +323,7 @@
   },
   {
    "name": "Napping in Saigon (Legal Nomads)",
-   "photos": 105,
+   "photos": 104,
    "status": "following",
    "sites": [
     "https://www.legalnomads.com/adventures-in-sleeping-an-instagram-series"
@@ -365,17 +340,6 @@
     "https://www.moriyamadaido.com/en/"
    ],
    "pages_opened": 24,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Daniel Soares",
-   "photos": 108,
-   "status": "following",
-   "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
-   ],
-   "pages_opened": 9,
    "problem": null,
    "details": []
   },
@@ -406,24 +370,35 @@
    "details": []
   },
   {
-   "name": "Aurélien Aumond",
-   "photos": 115,
+   "name": "Manuel Alvarez Diestro",
+   "photos": 125,
    "status": "following",
    "sites": [
-    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
+    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
    ],
    "pages_opened": 4,
    "problem": null,
    "details": []
   },
   {
-   "name": "Manuel Alvarez Diestro",
-   "photos": 123,
+   "name": "Daniel Soares",
+   "photos": 126,
    "status": "following",
    "sites": [
-    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
+    "https://www.saveur.com/neon-nights-nyc"
    ],
-   "pages_opened": 4,
+   "pages_opened": 11,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Aurélien Aumond",
+   "photos": 127,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
+   ],
+   "pages_opened": 5,
    "problem": null,
    "details": []
   },
@@ -445,8 +420,8 @@
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
    ],
-   "pages_opened": 1,
-   "problem": "No photos were found this time; showing the photos found before.",
+   "pages_opened": 18,
+   "problem": null,
    "details": []
   },
   {
@@ -456,18 +431,7 @@
    "sites": [
     "https://trantuanviet.com"
    ],
-   "pages_opened": 20,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Hanoi non-intentional design (Core77)",
-   "photos": 143,
-   "status": "following",
-   "sites": [
-    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
-   ],
-   "pages_opened": 6,
+   "pages_opened": 19,
    "problem": null,
    "details": []
   },
@@ -483,14 +447,25 @@
    "details": []
   },
   {
+   "name": "Hanoi non-intentional design (Core77)",
+   "photos": 147,
+   "status": "following",
+   "sites": [
+    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
+   ],
+   "pages_opened": 6,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Thomas Heaton",
    "photos": 148,
    "status": "following",
    "sites": [
     "https://www.thomasheaton.co.uk"
    ],
-   "pages_opened": 1,
-   "problem": "No photos were found this time; showing the photos found before.",
+   "pages_opened": 21,
+   "problem": null,
    "details": []
   },
   {
@@ -578,8 +553,8 @@
    "sites": [
     "https://www.rehahnphotographer.com"
    ],
-   "pages_opened": 1,
-   "problem": "No photos were found this time; showing the photos found before.",
+   "pages_opened": 8,
+   "problem": null,
    "details": []
   },
   {
@@ -713,7 +688,19 @@
     "https://www.thesochiproject.org",
     "https://www.robhornstra.com"
    ],
-   "pages_opened": 10,
+   "pages_opened": 12,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Frank Meadow Sutcliffe",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://whitbymuseum.org.uk/collection/photography/",
+    "https://shop.whitbymuseum.org.uk/"
+   ],
+   "pages_opened": 26,
    "problem": null,
    "details": []
   },
@@ -737,10 +724,14 @@
     "https://spruethmagers.com/artists/bernd-hilla-becher/",
     "https://www.moma.org/artists/436"
    ],
-   "pages_opened": 4,
+   "pages_opened": 28,
    "problem": null,
    "details": [
-    "https://www.moma.org/artists/436 — the site answered 403"
+    "https://www.moma.org/collection/ — the site answered 403",
+    "https://www.moma.org/calendar/film — the site answered 403",
+    "https://www.moma.org/calendar/exhibitions/history — the site answered 403",
+    "https://www.moma.org/collection/works/2106?artist_id=436&page=1&sov_referrer=artist — the site answered 403",
+    "https://www.moma.org/ — the site answered 403"
    ]
   },
   {
@@ -761,7 +752,7 @@
    "sites": [
     "https://phmuseum.com/projects/life-in-rain"
    ],
-   "pages_opened": 6,
+   "pages_opened": 10,
    "problem": null,
    "details": []
   },
@@ -800,6 +791,17 @@
    "details": []
   },
   {
+   "name": "Hans Gindlesberger",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
+   ],
+   "pages_opened": 22,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Abir Abdullah",
    "photos": 150,
    "status": "following",
@@ -828,8 +830,8 @@
    "sites": [
     "https://greggirard.com"
    ],
-   "pages_opened": 1,
-   "problem": "No photos were found this time; showing the photos found before.",
+   "pages_opened": 2,
+   "problem": null,
    "details": []
   },
   {
@@ -839,11 +841,9 @@
    "sites": [
     "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
    ],
-   "pages_opened": 18,
+   "pages_opened": 19,
    "problem": null,
-   "details": [
-    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
-   ]
+   "details": []
   },
   {
    "name": "Franck Bohbot",
@@ -902,7 +902,7 @@
   },
   {
    "name": "Stills",
-   "photos": 2355,
+   "photos": 2358,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
