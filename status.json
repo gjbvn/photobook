@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T23:10:02Z",
- "seconds": 1784,
+ "updated": "2026-12-16T22:29:58Z",
+ "seconds": 1759,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -188,7 +188,7 @@
   },
   {
    "name": "Jason Kummerfeldt",
-   "photos": 57,
+   "photos": 60,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -241,32 +241,6 @@
    "details": []
   },
   {
-   "name": "Vivian Maier",
-   "photos": 81,
-   "status": "following",
-   "sites": [
-    "https://www.vivianmaier.com"
-   ],
-   "pages_opened": 23,
-   "problem": null,
-   "details": [
-    "https://www.vivianmaier.com/vivian-maier-books/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/gallery/street-1/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/gallery/street-2/ — Page.goto: Timeout 40000ms exceeded."
-   ]
-  },
-  {
-   "name": "Todd Hido",
-   "photos": 82,
-   "status": "following",
-   "sites": [
-    "https://www.toddhido.com"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Wouter Vanhees",
    "photos": 84,
    "status": "following",
@@ -289,6 +263,17 @@
    "details": []
   },
   {
+   "name": "Todd Hido",
+   "photos": 85,
+   "status": "following",
+   "sites": [
+    "https://www.toddhido.com"
+   ],
+   "pages_opened": 24,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Roman Fox",
    "photos": 87,
    "status": "following",
@@ -305,6 +290,17 @@
    "status": "following",
    "sites": [
     "https://www.seantucker.photography"
+   ],
+   "pages_opened": 24,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Vivian Maier",
+   "photos": 99,
+   "status": "following",
+   "sites": [
+    "https://www.vivianmaier.com"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -371,7 +367,7 @@
   },
   {
    "name": "Manuel Alvarez Diestro",
-   "photos": 125,
+   "photos": 122,
    "status": "following",
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
@@ -382,7 +378,7 @@
   },
   {
    "name": "Daniel Soares",
-   "photos": 126,
+   "photos": 124,
    "status": "following",
    "sites": [
     "https://www.saveur.com/neon-nights-nyc"
@@ -393,7 +389,7 @@
   },
   {
    "name": "Aurélien Aumond",
-   "photos": 127,
+   "photos": 126,
    "status": "following",
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
@@ -420,7 +416,7 @@
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
    ],
-   "pages_opened": 18,
+   "pages_opened": 19,
    "problem": null,
    "details": []
   },
@@ -431,7 +427,7 @@
    "sites": [
     "https://trantuanviet.com"
    ],
-   "pages_opened": 19,
+   "pages_opened": 20,
    "problem": null,
    "details": []
   },
@@ -448,7 +444,7 @@
   },
   {
    "name": "Hanoi non-intentional design (Core77)",
-   "photos": 147,
+   "photos": 144,
    "status": "following",
    "sites": [
     "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
@@ -841,7 +837,7 @@
    "sites": [
     "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
    ],
-   "pages_opened": 19,
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -863,9 +859,15 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 12,
+   "pages_opened": 20,
    "problem": null,
-   "details": []
+   "details": [
+    "https://mymodernmet.com/?p=373856&preview=true&preview_id=373856 — the site answered 404",
+    "https://mymodernmet.com/?p=97467&preview=true&preview_id=97467 — the site answered 404",
+    "https://mymodernmet.com/xavier-portela-photography-tokyos-glow-pink/ — the site answered 404",
+    "https://mymodernmet.com/mary-mugot-night-photography-hong-kong/ — the site answered 404",
+    "https://mymodernmet.com/sharon-blance-hong-kong-neon/ — the site answered 404"
+   ]
   },
   {
    "name": "Hammock cafés (Vietnam Coracle)",
@@ -902,7 +904,7 @@
   },
   {
    "name": "Stills",
-   "photos": 2358,
+   "photos": 2378,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
