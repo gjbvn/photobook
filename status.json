@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T01:04:29Z",
- "seconds": 1680,
+ "updated": "2026-12-20T00:34:49Z",
+ "seconds": 1709,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -40,7 +40,7 @@
    "pages_opened": 1,
    "problem": "This website couldn’t be opened automatically. It may block automated visitors, or it was down. Tap the link to visit.",
    "details": [
-    "https://joepansa.com/portfolio — the site answered 404"
+    "https://joepansa.com/portfolio — the site answered 403"
    ]
   },
   {
@@ -200,23 +200,6 @@
    "details": []
   },
   {
-   "name": "Hans Gindlesberger",
-   "photos": 36,
-   "status": "following",
-   "sites": [
-    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
-   ],
-   "pages_opened": 24,
-   "problem": null,
-   "details": [
-    "https://lenscratch.com/2014/07/teresa-gagliano-flaneur/ — the site answered 429",
-    "https://lenscratch.com/2014/07/antoine-bruy-scrublands/ — the site answered 429",
-    "https://lenscratch.com/ — the site answered 429",
-    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429",
-    "https://lenscratch.com/educator-of-the-month/ — the site answered 429"
-   ]
-  },
-  {
    "name": "Jason Kummerfeldt",
    "photos": 57,
    "status": "following",
@@ -246,7 +229,7 @@
   },
   {
    "name": "Tristan Olphe",
-   "photos": 75,
+   "photos": 74,
    "status": "following",
    "sites": [
     "https://tristanolphe.com",
@@ -338,7 +321,7 @@
   },
   {
    "name": "Napping in Saigon (Legal Nomads)",
-   "photos": 105,
+   "photos": 104,
    "status": "following",
    "sites": [
     "https://www.legalnomads.com/adventures-in-sleeping-an-instagram-series"
@@ -385,19 +368,8 @@
    "details": []
   },
   {
-   "name": "Daniel Soares",
-   "photos": 119,
-   "status": "following",
-   "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
-   ],
-   "pages_opened": 10,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Manuel Alvarez Diestro",
-   "photos": 125,
+   "photos": 117,
    "status": "following",
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
@@ -407,13 +379,24 @@
    "details": []
   },
   {
+   "name": "Daniel Soares",
+   "photos": 120,
+   "status": "following",
+   "sites": [
+    "https://www.saveur.com/neon-nights-nyc"
+   ],
+   "pages_opened": 10,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Aurélien Aumond",
-   "photos": 129,
+   "photos": 122,
    "status": "following",
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
    ],
-   "pages_opened": 5,
+   "pages_opened": 4,
    "problem": null,
    "details": []
   },
@@ -451,8 +434,19 @@
    "details": []
   },
   {
+   "name": "Nicole Tung",
+   "photos": 144,
+   "status": "following",
+   "sites": [
+    "https://www.nicoletung.com"
+   ],
+   "pages_opened": 5,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Hanoi non-intentional design (Core77)",
-   "photos": 142,
+   "photos": 146,
    "status": "following",
    "sites": [
     "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
@@ -462,13 +456,13 @@
    "details": []
   },
   {
-   "name": "Nicole Tung",
-   "photos": 144,
+   "name": "Florian W. Mueller",
+   "photos": 147,
    "status": "following",
    "sites": [
-    "https://www.nicoletung.com"
+    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
    ],
-   "pages_opened": 5,
+   "pages_opened": 19,
    "problem": null,
    "details": []
   },
@@ -703,11 +697,9 @@
     "https://www.thesochiproject.org",
     "https://www.robhornstra.com"
    ],
-   "pages_opened": 10,
+   "pages_opened": 12,
    "problem": null,
-   "details": [
-    "https://www.robhornstra.com — Page.goto: Timeout 40000ms exceeded."
-   ]
+   "details": []
   },
   {
    "name": "Frank Meadow Sutcliffe",
@@ -741,10 +733,14 @@
     "https://spruethmagers.com/artists/bernd-hilla-becher/",
     "https://www.moma.org/artists/436"
    ],
-   "pages_opened": 4,
+   "pages_opened": 28,
    "problem": null,
    "details": [
-    "https://www.moma.org/artists/436 — the site answered 403"
+    "https://www.moma.org/collection/ — the site answered 403",
+    "https://www.moma.org/calendar/film — the site answered 403",
+    "https://www.moma.org/calendar/exhibitions/history — the site answered 403",
+    "https://www.moma.org/collection/works/2106?artist_id=436&page=1&sov_referrer=artist — the site answered 403",
+    "https://www.moma.org/ — the site answered 403"
    ]
   },
   {
@@ -804,6 +800,17 @@
    "details": []
   },
   {
+   "name": "Hans Gindlesberger",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
+   ],
+   "pages_opened": 21,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Abir Abdullah",
    "photos": 150,
    "status": "following",
@@ -837,19 +844,6 @@
    "details": []
   },
   {
-   "name": "Florian W. Mueller",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
-   ],
-   "pages_opened": 18,
-   "problem": null,
-   "details": [
-    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
-   ]
-  },
-  {
    "name": "Franck Bohbot",
    "photos": 150,
    "status": "following",
@@ -867,7 +861,7 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 12,
+   "pages_opened": 13,
    "problem": null,
    "details": []
   },
@@ -906,7 +900,7 @@
   },
   {
    "name": "Stills",
-   "photos": 2336,
+   "photos": 2346,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
