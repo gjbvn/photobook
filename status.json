@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T03:06:53Z",
- "seconds": 1732,
+ "updated": "2026-12-23T01:59:52Z",
+ "seconds": 1855,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -187,25 +187,8 @@
    "details": []
   },
   {
-   "name": "Vivian Maier",
-   "photos": 22,
-   "status": "following",
-   "sites": [
-    "https://www.vivianmaier.com"
-   ],
-   "pages_opened": 9,
-   "problem": null,
-   "details": [
-    "https://www.vivianmaier.com/vivian-maier-books/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/gallery/street-3/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/gallery/street-4/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/gallery/street-5/ — Page.goto: Timeout 40000ms exceeded.",
-    "https://www.vivianmaier.com/gallery/color-1/ — Page.goto: Timeout 40000ms exceeded."
-   ]
-  },
-  {
    "name": "Jason Kummerfeldt",
-   "photos": 56,
+   "photos": 59,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -233,7 +216,7 @@
   },
   {
    "name": "Tristan Olphe",
-   "photos": 75,
+   "photos": 74,
    "status": "following",
    "sites": [
     "https://tristanolphe.com",
@@ -269,22 +252,22 @@
    "details": []
   },
   {
-   "name": "Todd Hido",
-   "photos": 84,
+   "name": "Etienne Perrone",
+   "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.toddhido.com"
+    "https://www.etienneperrone.com/"
    ],
    "pages_opened": 24,
    "problem": null,
    "details": []
   },
   {
-   "name": "Etienne Perrone",
+   "name": "Todd Hido",
    "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.etienneperrone.com/"
+    "https://www.toddhido.com"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -307,6 +290,17 @@
    "status": "following",
    "sites": [
     "https://www.seantucker.photography"
+   ],
+   "pages_opened": 24,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Vivian Maier",
+   "photos": 99,
+   "status": "following",
+   "sites": [
+    "https://www.vivianmaier.com"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -346,6 +340,17 @@
    "details": []
   },
   {
+   "name": "Aurélien Aumond",
+   "photos": 108,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
+   ],
+   "pages_opened": 4,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Chris Killip",
    "photos": 109,
    "status": "following",
@@ -372,35 +377,13 @@
    "details": []
   },
   {
-   "name": "Aurélien Aumond",
-   "photos": 121,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
-   ],
-   "pages_opened": 4,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Manuel Alvarez Diestro",
-   "photos": 128,
+   "photos": 119,
    "status": "following",
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
    ],
    "pages_opened": 4,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Philip Jones Griffiths",
-   "photos": 136,
-   "status": "following",
-   "sites": [
-    "https://philipjonesgriffiths.org/timeline/vietnam/"
-   ],
-   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -416,6 +399,17 @@
    "details": []
   },
   {
+   "name": "Philip Jones Griffiths",
+   "photos": 137,
+   "status": "following",
+   "sites": [
+    "https://philipjonesgriffiths.org/timeline/vietnam/"
+   ],
+   "pages_opened": 18,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Tran Tuan Viet",
    "photos": 140,
    "status": "following",
@@ -427,17 +421,6 @@
    "details": []
   },
   {
-   "name": "Daniel Soares",
-   "photos": 143,
-   "status": "following",
-   "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
-   ],
-   "pages_opened": 15,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Nicole Tung",
    "photos": 144,
    "status": "following",
@@ -445,17 +428,6 @@
     "https://www.nicoletung.com"
    ],
    "pages_opened": 5,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Hanoi non-intentional design (Core77)",
-   "photos": 146,
-   "status": "following",
-   "sites": [
-    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
-   ],
-   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -489,6 +461,28 @@
     "https://shinnoguchiphotography.com"
    ],
    "pages_opened": 7,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Daniel Soares",
+   "photos": 148,
+   "status": "following",
+   "sites": [
+    "https://www.saveur.com/neon-nights-nyc"
+   ],
+   "pages_opened": 14,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Hanoi non-intentional design (Core77)",
+   "photos": 148,
+   "status": "following",
+   "sites": [
+    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
+   ],
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -556,18 +550,6 @@
     "https://www.rehahnphotographer.com"
    ],
    "pages_opened": 8,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Nguyen The Son",
-   "photos": 149,
-   "status": "following",
-   "sites": [
-    "https://nguyenartfoundation.com/artist/nguyen-the-son/",
-    "https://artvietnamgallery.com/product-category/artist/vietnamese-artists/nguyen-the-son/"
-   ],
-   "pages_opened": 9,
    "problem": null,
    "details": []
   },
@@ -657,6 +639,18 @@
     "https://www.adrienjeanphotography.com"
    ],
    "pages_opened": 13,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Nguyen The Son",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://nguyenartfoundation.com/artist/nguyen-the-son/",
+    "https://artvietnamgallery.com/product-category/artist/vietnamese-artists/nguyen-the-son/"
+   ],
+   "pages_opened": 9,
    "problem": null,
    "details": []
   },
@@ -839,9 +833,11 @@
    "sites": [
     "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
    ],
-   "pages_opened": 19,
+   "pages_opened": 18,
    "problem": null,
-   "details": []
+   "details": [
+    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
+   ]
   },
   {
    "name": "Franck Bohbot",
@@ -861,7 +857,7 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 12,
+   "pages_opened": 11,
    "problem": null,
    "details": []
   },
@@ -900,7 +896,7 @@
   },
   {
    "name": "Stills",
-   "photos": 1381,
+   "photos": 1410,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
