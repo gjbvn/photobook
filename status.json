@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T01:59:52Z",
- "seconds": 1855,
+ "updated": "2026-12-24T02:18:33Z",
+ "seconds": 1825,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 4,
+   "photos": 3,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
@@ -188,7 +188,7 @@
   },
   {
    "name": "Jason Kummerfeldt",
-   "photos": 59,
+   "photos": 56,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -252,22 +252,22 @@
    "details": []
   },
   {
-   "name": "Etienne Perrone",
-   "photos": 85,
+   "name": "Todd Hido",
+   "photos": 84,
    "status": "following",
    "sites": [
-    "https://www.etienneperrone.com/"
+    "https://www.toddhido.com"
    ],
    "pages_opened": 24,
    "problem": null,
    "details": []
   },
   {
-   "name": "Todd Hido",
+   "name": "Etienne Perrone",
    "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.toddhido.com"
+    "https://www.etienneperrone.com/"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -340,17 +340,6 @@
    "details": []
   },
   {
-   "name": "Aurélien Aumond",
-   "photos": 108,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
-   ],
-   "pages_opened": 4,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Chris Killip",
    "photos": 109,
    "status": "following",
@@ -377,13 +366,35 @@
    "details": []
   },
   {
+   "name": "Aurélien Aumond",
+   "photos": 117,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
+   ],
+   "pages_opened": 4,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Manuel Alvarez Diestro",
-   "photos": 119,
+   "photos": 121,
    "status": "following",
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
    ],
    "pages_opened": 4,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Philip Jones Griffiths",
+   "photos": 136,
+   "status": "following",
+   "sites": [
+    "https://philipjonesgriffiths.org/timeline/vietnam/"
+   ],
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -395,17 +406,6 @@
     "https://wepresent.wetransfer.com/stories/yash-sheth-photography-mumbai"
    ],
    "pages_opened": 9,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Philip Jones Griffiths",
-   "photos": 137,
-   "status": "following",
-   "sites": [
-    "https://philipjonesgriffiths.org/timeline/vietnam/"
-   ],
-   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -428,6 +428,17 @@
     "https://www.nicoletung.com"
    ],
    "pages_opened": 5,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Hanoi non-intentional design (Core77)",
+   "photos": 145,
+   "status": "following",
+   "sites": [
+    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
+   ],
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -465,24 +476,13 @@
    "details": []
   },
   {
-   "name": "Daniel Soares",
+   "name": "Hans Gindlesberger",
    "photos": 148,
    "status": "following",
    "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
+    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
    ],
-   "pages_opened": 14,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Hanoi non-intentional design (Core77)",
-   "photos": 148,
-   "status": "following",
-   "sites": [
-    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
-   ],
-   "pages_opened": 6,
+   "pages_opened": 21,
    "problem": null,
    "details": []
   },
@@ -783,17 +783,6 @@
    "details": []
   },
   {
-   "name": "Hans Gindlesberger",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
-   ],
-   "pages_opened": 22,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Abir Abdullah",
    "photos": 150,
    "status": "following",
@@ -833,11 +822,9 @@
    "sites": [
     "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
    ],
-   "pages_opened": 18,
+   "pages_opened": 19,
    "problem": null,
-   "details": [
-    "https://www.thisiscolossal.com/?memberful_endpoint=auth — the site answered 403"
-   ]
+   "details": []
   },
   {
    "name": "Franck Bohbot",
@@ -856,6 +843,17 @@
    "status": "following",
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
+   ],
+   "pages_opened": 11,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Daniel Soares",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://www.saveur.com/neon-nights-nyc"
    ],
    "pages_opened": 11,
    "problem": null,
@@ -890,13 +888,13 @@
    "sites": [
     "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool"
    ],
-   "pages_opened": 11,
+   "pages_opened": 9,
    "problem": null,
    "details": []
   },
   {
    "name": "Stills",
-   "photos": 1410,
+   "photos": 1389,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
