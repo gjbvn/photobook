@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T02:18:33Z",
- "seconds": 1825,
+ "updated": "2026-12-25T02:14:30Z",
+ "seconds": 1698,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -188,7 +188,7 @@
   },
   {
    "name": "Jason Kummerfeldt",
-   "photos": 56,
+   "photos": 55,
    "status": "following",
    "sites": [
     "https://graincheck.darkroom.com"
@@ -252,22 +252,22 @@
    "details": []
   },
   {
-   "name": "Todd Hido",
-   "photos": 84,
+   "name": "Etienne Perrone",
+   "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.toddhido.com"
+    "https://www.etienneperrone.com/"
    ],
    "pages_opened": 24,
    "problem": null,
    "details": []
   },
   {
-   "name": "Etienne Perrone",
+   "name": "Todd Hido",
    "photos": 85,
    "status": "following",
    "sites": [
-    "https://www.etienneperrone.com/"
+    "https://www.toddhido.com"
    ],
    "pages_opened": 24,
    "problem": null,
@@ -354,6 +354,17 @@
    ]
   },
   {
+   "name": "Manuel Alvarez Diestro",
+   "photos": 112,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
+   ],
+   "pages_opened": 4,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Willem Verbeeck",
    "photos": 115,
    "status": "following",
@@ -366,39 +377,6 @@
    "details": []
   },
   {
-   "name": "Aurélien Aumond",
-   "photos": 117,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
-   ],
-   "pages_opened": 4,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Manuel Alvarez Diestro",
-   "photos": 121,
-   "status": "following",
-   "sites": [
-    "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
-   ],
-   "pages_opened": 4,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Philip Jones Griffiths",
-   "photos": 136,
-   "status": "following",
-   "sites": [
-    "https://philipjonesgriffiths.org/timeline/vietnam/"
-   ],
-   "pages_opened": 18,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Yash Sheth",
    "photos": 136,
    "status": "following",
@@ -406,6 +384,17 @@
     "https://wepresent.wetransfer.com/stories/yash-sheth-photography-mumbai"
    ],
    "pages_opened": 9,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Philip Jones Griffiths",
+   "photos": 137,
+   "status": "following",
+   "sites": [
+    "https://philipjonesgriffiths.org/timeline/vietnam/"
+   ],
+   "pages_opened": 19,
    "problem": null,
    "details": []
   },
@@ -432,8 +421,19 @@
    "details": []
   },
   {
+   "name": "Aurélien Aumond",
+   "photos": 144,
+   "status": "following",
+   "sites": [
+    "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
+   ],
+   "pages_opened": 5,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Hanoi non-intentional design (Core77)",
-   "photos": 145,
+   "photos": 147,
    "status": "following",
    "sites": [
     "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
@@ -476,13 +476,13 @@
    "details": []
   },
   {
-   "name": "Hans Gindlesberger",
+   "name": "Xavier Portela",
    "photos": 148,
    "status": "following",
    "sites": [
-    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
+    "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 21,
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -550,6 +550,17 @@
     "https://www.rehahnphotographer.com"
    ],
    "pages_opened": 8,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Daniel Soares",
+   "photos": 149,
+   "status": "following",
+   "sites": [
+    "https://www.saveur.com/neon-nights-nyc"
+   ],
+   "pages_opened": 17,
    "problem": null,
    "details": []
   },
@@ -720,10 +731,14 @@
     "https://spruethmagers.com/artists/bernd-hilla-becher/",
     "https://www.moma.org/artists/436"
    ],
-   "pages_opened": 4,
+   "pages_opened": 28,
    "problem": null,
    "details": [
-    "https://www.moma.org/artists/436 — the site answered 403"
+    "https://www.moma.org/collection/ — the site answered 403",
+    "https://www.moma.org/calendar/film — the site answered 403",
+    "https://www.moma.org/calendar/exhibitions/history — the site answered 403",
+    "https://www.moma.org/collection/works/2106?artist_id=436&page=1&sov_referrer=artist — the site answered 403",
+    "https://www.moma.org/ — the site answered 403"
    ]
   },
   {
@@ -783,13 +798,24 @@
    "details": []
   },
   {
+   "name": "Hans Gindlesberger",
+   "photos": 150,
+   "status": "following",
+   "sites": [
+    "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
+   ],
+   "pages_opened": 22,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Abir Abdullah",
    "photos": 150,
    "status": "following",
    "sites": [
     "https://www.tbsnews.net/node/1216191"
    ],
-   "pages_opened": 4,
+   "pages_opened": 5,
    "problem": null,
    "details": []
   },
@@ -822,7 +848,7 @@
    "sites": [
     "https://www.thisiscolossal.com/2018/11/nightshift-by-florian-mueller/"
    ],
-   "pages_opened": 19,
+   "pages_opened": 18,
    "problem": null,
    "details": []
   },
@@ -834,28 +860,6 @@
     "https://www.franckbohbot.com"
    ],
    "pages_opened": 4,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Xavier Portela",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://mymodernmet.com/neon-photography-xavier-portela/"
-   ],
-   "pages_opened": 11,
-   "problem": null,
-   "details": []
-  },
-  {
-   "name": "Daniel Soares",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
-   ],
-   "pages_opened": 11,
    "problem": null,
    "details": []
   },
@@ -894,7 +898,7 @@
   },
   {
    "name": "Stills",
-   "photos": 1389,
+   "photos": 1370,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
