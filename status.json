@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T02:18:19Z",
- "seconds": 1656,
+ "updated": "2027-01-01T02:31:24Z",
+ "seconds": 1648,
  "photographers": [
   {
    "name": "Tatsuo Suzuki",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Elliott Erwitt",
-   "photos": 4,
+   "photos": 3,
    "status": "following",
    "sites": [
     "https://www.elliotterwitt.com"
@@ -188,7 +188,7 @@
   },
   {
    "name": "Hans Gindlesberger",
-   "photos": 36,
+   "photos": 24,
    "status": "following",
    "sites": [
     "https://lenscratch.com/2014/07/hans-gindlesberger-weighing-rain/"
@@ -196,11 +196,11 @@
    "pages_opened": 24,
    "problem": null,
    "details": [
+    "https://lenscratch.com/submit/submit-to-student-prize-2026/ — the site answered 429",
+    "https://lenscratch.com/2014/07/michelle-rogers-pritzl-those-whose-hands-and-hearts-are-pure/ — the site answered 429",
     "https://lenscratch.com/2014/07/teresa-gagliano-flaneur/ — the site answered 429",
-    "https://lenscratch.com/2014/07/antoine-bruy-scrublands/ — the site answered 429",
     "https://lenscratch.com/ — the site answered 429",
-    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429",
-    "https://lenscratch.com/educator-of-the-month/ — the site answered 429"
+    "https://lenscratch.com/in-focus-the-mfa-review/ — the site answered 429"
    ]
   },
   {
@@ -211,6 +211,17 @@
     "https://graincheck.darkroom.com"
    ],
    "pages_opened": 24,
+   "problem": null,
+   "details": []
+  },
+  {
+   "name": "Roman Fox",
+   "photos": 57,
+   "status": "following",
+   "sites": [
+    "https://www.snapsbyfox.com"
+   ],
+   "pages_opened": 1,
    "problem": null,
    "details": []
   },
@@ -291,17 +302,6 @@
    "details": []
   },
   {
-   "name": "Roman Fox",
-   "photos": 87,
-   "status": "following",
-   "sites": [
-    "https://www.snapsbyfox.com"
-   ],
-   "pages_opened": 1,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "Sean Tucker",
    "photos": 90,
    "status": "following",
@@ -357,6 +357,17 @@
    "details": []
   },
   {
+   "name": "Daniel Soares",
+   "photos": 108,
+   "status": "following",
+   "sites": [
+    "https://www.saveur.com/neon-nights-nyc"
+   ],
+   "pages_opened": 8,
+   "problem": null,
+   "details": []
+  },
+  {
    "name": "Chris Killip",
    "photos": 109,
    "status": "following",
@@ -384,7 +395,7 @@
   },
   {
    "name": "Aurélien Aumond",
-   "photos": 117,
+   "photos": 119,
    "status": "following",
    "sites": [
     "https://www.designboom.com/architecture/aurelien-aumond-serene-glow-tokyo-buildings-after-dark-iphone-lens-09-12-2024/"
@@ -395,7 +406,7 @@
   },
   {
    "name": "Manuel Alvarez Diestro",
-   "photos": 127,
+   "photos": 124,
    "status": "following",
    "sites": [
     "https://www.designboom.com/art/manuel-alvarez-diestro-photo-series-urban-expansion-fabric-landscapes-seas-construction-06-12-2025/"
@@ -422,7 +433,7 @@
    "sites": [
     "https://philipjonesgriffiths.org/timeline/vietnam/"
    ],
-   "pages_opened": 18,
+   "pages_opened": 19,
    "problem": null,
    "details": []
   },
@@ -449,13 +460,13 @@
    "details": []
   },
   {
-   "name": "Daniel Soares",
-   "photos": 144,
+   "name": "Hanoi non-intentional design (Core77)",
+   "photos": 147,
    "status": "following",
    "sites": [
-    "https://www.saveur.com/neon-nights-nyc"
+    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
    ],
-   "pages_opened": 10,
+   "pages_opened": 6,
    "problem": null,
    "details": []
   },
@@ -555,7 +566,7 @@
    "sites": [
     "https://www.rehahnphotographer.com"
    ],
-   "pages_opened": 8,
+   "pages_opened": 9,
    "problem": null,
    "details": []
   },
@@ -854,7 +865,7 @@
    "sites": [
     "https://mymodernmet.com/neon-photography-xavier-portela/"
    ],
-   "pages_opened": 13,
+   "pages_opened": 11,
    "problem": null,
    "details": []
   },
@@ -881,30 +892,19 @@
    "details": []
   },
   {
-   "name": "Hanoi non-intentional design (Core77)",
-   "photos": 150,
-   "status": "following",
-   "sites": [
-    "https://www.core77.com/posts/15539/postcards-from-asia-hanoi-non-intentional-design-15539"
-   ],
-   "pages_opened": 6,
-   "problem": null,
-   "details": []
-  },
-  {
    "name": "The Vietnamese plastic stool (Vietcetera)",
    "photos": 150,
    "status": "following",
    "sites": [
     "https://vietcetera.com/en/a-brief-history-of-the-vietnamese-plastic-stool"
    ],
-   "pages_opened": 9,
+   "pages_opened": 11,
    "problem": null,
    "details": []
   },
   {
    "name": "Stills",
-   "photos": 1423,
+   "photos": 1358,
    "status": "following",
    "sites": [
     "https://www.stills.com/categories/transportation",
@@ -963,9 +963,9 @@
    "details": [
     "https://www.stills.com/stock-images/travel — the site answered 405",
     "https://www.stills.com/stock-images/travel?page=2 — the site answered 405",
+    "https://www.stills.com/categories/architecture?page=2 — the site answered 502",
     "https://www.stills.com/stock-images/travel?page=3 — the site answered 405",
-    "https://www.stills.com/stock-images/travel?page=4 — the site answered 405",
-    "https://www.stills.com/stock-images/travel?page=5 — the site answered 405"
+    "https://www.stills.com/stock-images/travel?page=4 — the site answered 405"
    ]
   }
  ]
